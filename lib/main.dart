@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
     const verde = Color(0xFF147D72);
 
     return MaterialApp(
-      title: 'Mi Inventario',
+      title: 'LocalStorage Flutter',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,

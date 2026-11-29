@@ -37,7 +37,7 @@ class _PrincipalState extends State<Principal> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          'Mi Inventario',
+          'LocalStorage Flutter',
           style: TextStyle(fontWeight: FontWeight.w700),
         ),
         actions: [

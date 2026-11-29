@@ -1,4 +1,4 @@
-# Mi Inventario
+# LocalStorage Flutter
 
 Aplicación sencilla para registrar productos y proveedores en una base de datos SQLite local.
 
